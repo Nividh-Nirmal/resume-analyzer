@@ -1,0 +1,36 @@
+John Doe
+Software Engineer
+Email: john.doe@email.com
+Phone: +1-555-123-4567
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 5 years of experience in full-stack development. 
+Proficient in Python, JavaScript, React, and Node.js. Strong problem-solving skills 
+and ability to work in team environments.
+
+TECHNICAL SKILLS
+- Languages: Python, JavaScript, Java, SQL
+- Frontend: React, Angular, HTML5, CSS3
+- Backend: Node.js, Django, Flask
+- Database: MySQL, MongoDB, PostgreSQL
+- Tools: Git, Docker, AWS, Kubernetes
+
+WORK EXPERIENCE
+
+Senior Software Engineer | Tech Company Inc. | 2022-2024
+- Developed and maintained web applications using React and Node.js
+- Improved application performance by 40% through code optimization
+- Led a team of 3 junior developers
+
+Software Engineer | Digital Solutions LLC | 2019-2022
+- Built RESTful APIs using Django and Flask
+- Collaborated with cross-functional teams to deliver projects
+- Implemented automated testing reducing bugs by 30%
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2015-2019
+
+CERTIFICATIONS
+- AWS Certified Developer
+- Google Cloud Professional
